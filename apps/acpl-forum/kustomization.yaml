@@ -13,6 +13,6 @@ resources:
 images:
   - name: acpl-forum
     newName: registry.siluni.fr/siluni-svg/acpl-forum
-    newTag: "652b0feb"
+    newTag: "a7d07cb7"
 generators:
   - ksops-generator.yaml
